@@ -16,8 +16,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
+import com.example.markeplaceappcompose.presentation.ui.mylistingscard.MyListingsCard
 import com.example.markeplaceappcompose.presentation.viewmodel.product.ProductViewModel
-import com.example.markeplaceappcompose.ui.mylistingscard.MyListingsCard
+
 
 @Composable
 fun MyListingScreen(viewModel: ProductViewModel, navController: NavController) {

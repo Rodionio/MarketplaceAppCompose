@@ -1,4 +1,4 @@
-package com.example.markeplaceappcompose.presentation.viewmodel.product
+package com.example.markeplaceappcompose.presentation.state
 
 import com.example.markeplaceappcompose.data.local.dao.entity.ProductEntity
 

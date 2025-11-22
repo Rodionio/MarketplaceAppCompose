@@ -1,4 +1,4 @@
-package com.example.markeplaceappcompose.ui.mylistingscard
+package com.example.markeplaceappcompose.presentation.ui.mylistingscard
 
 
 import androidx.compose.foundation.background

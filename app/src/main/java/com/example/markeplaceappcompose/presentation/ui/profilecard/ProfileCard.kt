@@ -1,4 +1,4 @@
-package com.example.markeplaceappcompose.ui.profilecard
+package com.example.markeplaceappcompose.presentation.ui.profilecard
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column

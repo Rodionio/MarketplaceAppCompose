@@ -1,4 +1,4 @@
-package com.example.markeplaceappcompose.ui.productcard
+package com.example.markeplaceappcompose.presentation.ui.productcard
 
 
 import androidx.compose.foundation.clickable
@@ -27,7 +27,7 @@ import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import coil.compose.AsyncImage
 import com.example.markeplaceappcompose.data.local.dao.entity.ProductEntity
-import com.example.markeplaceappcompose.presentation.viewmodel.product.ProductListState
+import com.example.markeplaceappcompose.presentation.state.ProductListState
 import com.example.markeplaceappcompose.presentation.viewmodel.product.ProductViewModel
 
 @Composable

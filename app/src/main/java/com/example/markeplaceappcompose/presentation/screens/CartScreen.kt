@@ -13,7 +13,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import com.example.markeplaceappcompose.presentation.viewmodel.product.ProductViewModel
-import com.example.markeplaceappcompose.ui.cartcard.CartCard
+import com.example.markeplaceappcompose.presentation.ui.cartcard.CartCard
 
 @Composable
 fun CartScreen(

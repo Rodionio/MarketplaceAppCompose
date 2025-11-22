@@ -10,7 +10,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavHostController
-import com.example.markeplaceappcompose.ui.profilecard.ProfileCard
+import com.example.markeplaceappcompose.presentation.ui.profilecard.ProfileCard
 
 
 @Composable

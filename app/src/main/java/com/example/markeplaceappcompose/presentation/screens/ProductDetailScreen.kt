@@ -9,8 +9,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
+import com.example.markeplaceappcompose.presentation.ui.productdetailcard.ProductDetailCard
 import com.example.markeplaceappcompose.presentation.viewmodel.product.ProductViewModel
-import com.example.markeplaceappcompose.ui.productdetailcard.ProductDetailCard
+
 
 @Composable
 fun ProductDetailScreen(

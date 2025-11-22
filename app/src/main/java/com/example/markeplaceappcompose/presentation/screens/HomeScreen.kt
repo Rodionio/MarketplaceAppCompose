@@ -11,9 +11,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
+import com.example.markeplaceappcompose.presentation.ui.productcard.ProductList
+import com.example.markeplaceappcompose.presentation.ui.searchbar.SearchBar
 import com.example.markeplaceappcompose.presentation.viewmodel.product.ProductViewModel
-import com.example.markeplaceappcompose.ui.productcard.ProductList
-import com.example.markeplaceappcompose.ui.searchbar.SearchBar
+
 
 
 @Composable

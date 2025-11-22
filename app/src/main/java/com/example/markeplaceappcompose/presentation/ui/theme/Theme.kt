@@ -1,4 +1,4 @@
-package com.example.markeplaceappcompose.ui.theme
+package com.example.markeplaceappcompose.presentation.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme

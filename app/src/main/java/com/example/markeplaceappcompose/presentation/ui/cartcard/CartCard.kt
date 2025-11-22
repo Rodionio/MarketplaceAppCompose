@@ -1,4 +1,4 @@
-package com.example.markeplaceappcompose.ui.cartcard
+package com.example.markeplaceappcompose.presentation.ui.cartcard
 
 import android.widget.Toast
 import androidx.compose.foundation.background

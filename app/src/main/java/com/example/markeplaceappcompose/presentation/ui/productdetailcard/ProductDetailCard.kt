@@ -1,4 +1,4 @@
-package com.example.markeplaceappcompose.ui.productdetailcard
+package com.example.markeplaceappcompose.presentation.ui.productdetailcard
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*

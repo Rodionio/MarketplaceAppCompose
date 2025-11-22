@@ -16,7 +16,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.markeplaceappcompose.presentation.viewmodel.product.ProductViewModel
-import com.example.markeplaceappcompose.ui.addproductcard.AddProductCard
+import com.example.markeplaceappcompose.presentation.ui.addproductcard.AddProductCard
 import java.io.File
 
 @Composable
@@ -48,7 +48,7 @@ fun AddProductScreen(
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
 
-        AddProductCard(
+        _root_ide_package_.com.example.markeplaceappcompose.presentation.ui.addproductcard.AddProductCard(
             name = name,
             price = price,
             description = description,

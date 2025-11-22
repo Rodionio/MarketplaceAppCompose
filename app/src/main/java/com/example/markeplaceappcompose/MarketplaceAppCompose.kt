@@ -5,7 +5,7 @@ import com.example.markeplaceappcompose.data.repository.ProductRepositoryImpl
 import com.example.markeplaceappcompose.domain.repository.ProductRepository
 import kotlinx.coroutines.Dispatchers
 
-class MarkeeplaceAppCompose : Application() {
+class MarketplaceAppCompose : Application() {
 
     lateinit var productRepository: ProductRepository
         private set

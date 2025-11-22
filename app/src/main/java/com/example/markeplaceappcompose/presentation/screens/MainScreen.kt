@@ -6,9 +6,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.compose.rememberNavController
-import com.example.markeplaceappcompose.MarkeeplaceAppCompose
-import com.example.markeplaceappcompose.ui.navigation.BottomNavigation
+import com.example.markeplaceappcompose.MarketplaceAppCompose
+//import com.example.markeplaceappcompose.ui.navigation.BottomNavigation
 import com.example.markeplaceappcompose.presentation.navigation.NavigationGraph
+import com.example.markeplaceappcompose.presentation.ui.navigation.BottomNavigation
 import com.example.markeplaceappcompose.presentation.viewmodel.product.ProductViewModel
 import com.example.markeplaceappcompose.presentation.viewmodel.product.ProductViewModelFactory
 
@@ -17,7 +18,7 @@ import com.example.markeplaceappcompose.presentation.viewmodel.product.ProductVi
 @Composable
 fun MainScreen() {
     val navController = rememberNavController()
-    val context = LocalContext.current.applicationContext as MarkeeplaceAppCompose
+    val context = LocalContext.current.applicationContext as MarketplaceAppCompose
 
     val productViewModel: ProductViewModel = viewModel(
         factory = ProductViewModelFactory(context.productRepository)

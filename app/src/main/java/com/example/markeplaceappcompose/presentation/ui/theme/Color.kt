@@ -1,4 +1,4 @@
-package com.example.markeplaceappcompose.ui.theme
+package com.example.markeplaceappcompose.presentation.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

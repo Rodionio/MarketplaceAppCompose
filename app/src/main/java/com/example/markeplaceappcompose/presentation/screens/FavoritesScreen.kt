@@ -17,8 +17,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
+import com.example.markeplaceappcompose.presentation.ui.productcard.ProductCard
 import com.example.markeplaceappcompose.presentation.viewmodel.product.ProductViewModel
-import com.example.markeplaceappcompose.ui.productcard.ProductCard
+
 
 @Composable
 fun FavoritesScreen(viewModel: ProductViewModel, navController: NavController) {

@@ -1,4 +1,4 @@
-package com.example.markeplaceappcompose.ui.addproductcard
+package com.example.markeplaceappcompose.presentation.ui.addproductcard
 
 
 import androidx.compose.foundation.Image
