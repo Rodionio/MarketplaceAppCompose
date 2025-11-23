@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.marketplaceappcompose"
+    namespace = "com.example.markeplaceappcompose"
     compileSdk = 36
 
     defaultConfig {
